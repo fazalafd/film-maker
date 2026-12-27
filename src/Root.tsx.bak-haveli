@@ -1,0 +1,28 @@
+import { Movie3DComposition, BoyCatWalkComposition } from "./SampleComposition";
+import { Cartoon2DComposition } from "./Cartoon2D";
+import { Cartoon3DComposition } from "./Cartoon3D";
+import { Short30Composition } from "./Short30";
+import { SparkyLumaComposition } from "./SparkyLuma";
+import { Story6Composition } from "./Story6";
+import { StoryLionComposition } from "./StoryLion";
+import { Elephant3DComposition } from "./Elephant3D";
+import { GirlsWalk3DComposition } from "./GirlsWalk3D";
+import { GirlsWalkNarratedComposition } from "./GirlsWalkNarrated";
+
+export const RemotionRoot: React.FC = () => {
+  return (
+    <>
+      <Short30Composition />
+      <StoryLionComposition />
+      <Elephant3DComposition />
+      <GirlsWalk3DComposition />
+      <GirlsWalkNarratedComposition />
+      <Story6Composition />
+      <SparkyLumaComposition />
+      <Movie3DComposition />
+      <BoyCatWalkComposition />
+      <Cartoon2DComposition />
+      <Cartoon3DComposition />
+    </>
+  );
+};

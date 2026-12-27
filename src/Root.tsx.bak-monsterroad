@@ -1,0 +1,18 @@
+import { Movie3DComposition, BoyCatWalkComposition } from "./SampleComposition";
+import { Cartoon2DComposition } from "./Cartoon2D";
+import { Cartoon3DComposition } from "./Cartoon3D";
+import { HaveliShadowComposition } from "./HaveliShadow";
+import { RoadMonsterComposition } from "./RoadMonster";
+
+export const RemotionRoot: React.FC = () => {
+  return (
+    <>
+      <RoadMonsterComposition />
+      <HaveliShadowComposition />
+      <Movie3DComposition />
+      <BoyCatWalkComposition />
+      <Cartoon2DComposition />
+      <Cartoon3DComposition />
+    </>
+  );
+};

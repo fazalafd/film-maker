@@ -1,0 +1,11 @@
+node_modules
+dist
+.DS_Store
+.env
+
+# Ignore the output video from Git but not videos you import into src/.
+out
+
+# Large audio files — use LFS or keep local
+public/audio/story-audio.wav
+public/audio/lion-audio.wav
