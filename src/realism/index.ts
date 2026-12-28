@@ -6,3 +6,4 @@ export { ImperfectionMapper } from "./ImperfectionMapper";
 export { CinematicCamera } from "./CinematicCamera";
 export { LensEffects } from "./LensEffects";
 export { MotionBlurAccumulator, useMotionBlurTime } from "./MotionBlurAccumulator";
+export { AOVExporter } from "./AOVExporter";
